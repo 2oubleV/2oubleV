@@ -9,35 +9,35 @@
   <a href="mailto:contact@wmallevays.fr"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge" alt="Email"></a>
 </p>
 
-## 👋 Hey, I'm William
+## Hey, I'm William
 
-- 💼 Software developer at **Gorille.co**, on a customer analytics product: Python pipelines at one end, React at the other
-- 🎓 Epitech Master's degree, with a year at Dublin City University
-- 🐚 I once wrote [my own Unix shell in C](https://github.com/2oubleV/minishell2). I still use zsh.
-- 🥖 French, fluent in English
+- Software developer at **Gorille.co**, on a customer analytics product: Python pipelines at one end, React at the other
+- Epitech Master's degree, with a year at Dublin City University
+- I once wrote [my own Unix shell in C](https://github.com/2oubleV/minishell2). I still use zsh.
+- French, fluent in English
 
-## 🚀 What I'm building
+## What I'm building
 
-### 🌊 Portance
+### Portance
 **System design you can watch.** Scroll through a lesson and see traffic flow through a system, drawn to scale: a stream is as wide as its load, a machine as wide as its capacity. A queueing model computes the numbers.<br>
-`TypeScript` `Next.js` `React` · 🔒 private for now
+`TypeScript` `Next.js` `React` · private for now
 
-### 🫧 bubble
+### bubble
 **From a client's brief to reviewed software.** An architect agent composes a solution from a catalog of 20 modules, then a developer reviews it, adjusts it and delivers.<br>
-`TypeScript` `Next.js` `Hono` `PostgreSQL` `Docker` · 🚧 in development, the agent is still simulated
+`TypeScript` `Next.js` `Hono` `PostgreSQL` `Docker` · in development, the agent is still simulated
 
-### 📊 Event pipeline
+### Event pipeline
 **Marketing events in, usable data out.** A Python and Pandas pipeline that turns messy, schema-less event streams into something a team can query.<br>
-`Python` `Pandas` `InfluxDB` · 📝 [read the story](https://www.wmallevays.fr/blog/data_rafinery)
+`Python` `Pandas` `InfluxDB` · [read the story](https://www.wmallevays.fr/blog/data_rafinery)
 
-## 🧰 My toolbox
+## My toolbox
 
 <p align="center">
   <!-- To change it: https://skillicons.dev/icons?i=ts,py,react,nextjs,nodejs,express,nestjs,postgres,mongodb,docker,tailwind,c&perline=12 -->
   <img src="assets/stack.svg" alt="TypeScript, Python, React, Next.js, Node.js, Express, NestJS, PostgreSQL, MongoDB, Docker, Tailwind CSS, C">
 </p>
 
-## 🐍 A snake eats my commits every day
+## A snake eats my commits every day
 
 <p align="center">
   <picture>
